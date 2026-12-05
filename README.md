@@ -3,6 +3,7 @@
 </p>
 
 <p align="center">
+  <a href="https://johnpatrick1518-chi.vercel.app"><img src="https://img.shields.io/badge/Portfolio-142B45?style=flat-square&logo=vercel&logoColor=white" alt="Professional Portfolio"></a>
   <a href="https://www.linkedin.com/in/johnpatrick-panoy/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="documents/John_Patrick_Panoy_Resume.pdf"><img src="https://img.shields.io/badge/R%C3%A9sum%C3%A9-PDF-334155?style=flat-square" alt="View résumé PDF"></a>
 </p>
@@ -122,4 +123,4 @@ Artificial intelligence, machine learning, computer vision, data science, applie
 
 ## Connect With Me
 
-[LinkedIn](https://www.linkedin.com/in/johnpatrick-panoy/) · [View or download public résumé (PDF)](documents/John_Patrick_Panoy_Resume.pdf)
+[Portfolio](https://johnpatrick1518-chi.vercel.app) · [LinkedIn](https://www.linkedin.com/in/johnpatrick-panoy/) · [View or download public résumé (PDF)](documents/John_Patrick_Panoy_Resume.pdf)
