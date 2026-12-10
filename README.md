@@ -22,6 +22,12 @@ Kenny explores the integration of autonomous robotics, computer vision, gesture-
 
 ## Featured Projects
 
+[**Bicol Data Observatory — V1.0.0 · Live application**](https://bicol-data-observatory.streamlit.app) · [Source and release](https://github.com/johnpatrick1518/Bicol-Data-Observatory/releases/tag/v1.0.0)
+
+An independent synthetic-data demonstration with 14 analytical pages, 9 datasets, 1,624 records, 45 indicators, geospatial visualization, forecasting and scenario simulation. Python, Pandas, NumPy, DuckDB, Plotly and Streamlit. Passed 210 local regression tests and separate Linux CI checks. All socioeconomic values are fictional, not official statistics or policy evidence.
+
+[**Professional portfolio V2.1**](https://johnpatrick1518-chi.vercel.app) — released with approved KENNY artwork and actual application screenshots, custom project illustrations and BSDA integration.
+
 | Project | Technical highlights |
 | --- | --- |
 | [Kenny Gesture Lab](https://github.com/johnpatrick1518/KENNY-YOLO) | Three-class YOLOv8 image classification, MediaPipe hand localization, FastAPI, camera/upload interface, training and evaluation reports. |
