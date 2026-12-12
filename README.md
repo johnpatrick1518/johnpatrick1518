@@ -28,6 +28,8 @@ An independent synthetic-data demonstration with 14 analytical pages, 9 datasets
 
 [**Professional portfolio V2.1**](https://johnpatrick1518-chi.vercel.app) — released with approved KENNY artwork and actual application screenshots, custom project illustrations and BSDA integration.
 
+**OJT Preparation Studio — V1.0.0 · Windows Desktop Revision 1** — Personal offline-first learning application built with React, TypeScript, FastAPI, SQLite and PyWebView. Includes 40 modules, 122 lessons, 497 assessment items, adaptive mastery, SQL practice and manual Python exercises. Local conditional release; source not yet published. Owner-reported desktop verification: 41 passing regression tests; optional Ollama inference remains untested.
+
 | Project | Technical highlights |
 | --- | --- |
 | [Kenny Gesture Lab](https://github.com/johnpatrick1518/KENNY-YOLO) | Three-class YOLOv8 image classification, MediaPipe hand localization, FastAPI, camera/upload interface, training and evaluation reports. |
@@ -63,6 +65,11 @@ Tools and technologies I have worked with in academic or personal projects:
 
 ### Data Science & Analytics
 
+![DuckDB](https://img.shields.io/badge/DuckDB-334155?style=flat-square)
+![Streamlit](https://img.shields.io/badge/Streamlit-334155?style=flat-square)
+![Plotly](https://img.shields.io/badge/Plotly-334155?style=flat-square)
+![Shapely](https://img.shields.io/badge/Shapely-334155?style=flat-square)
+
 ![Pandas](https://img.shields.io/badge/Pandas-176B70?style=flat-square&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-176B70?style=flat-square&logo=numpy&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-176B70?style=flat-square)
@@ -80,6 +87,12 @@ Tools and technologies I have worked with in academic or personal projects:
 ![Jetson Nano](https://img.shields.io/badge/Jetson%20Nano-334155?style=flat-square&logo=nvidia&logoColor=white)
 
 ### Development & Systems
+
+![React](https://img.shields.io/badge/React-334155?style=flat-square)
+![TypeScript](https://img.shields.io/badge/TypeScript-334155?style=flat-square)
+![Astro](https://img.shields.io/badge/Astro-334155?style=flat-square)
+![PyWebView](https://img.shields.io/badge/PyWebView-334155?style=flat-square)
+![Playwright](https://img.shields.io/badge/Playwright-334155?style=flat-square)
 
 ![FastAPI](https://img.shields.io/badge/FastAPI-245A81?style=flat-square&logo=fastapi&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-245A81?style=flat-square&logo=flask&logoColor=white)
